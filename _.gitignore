@@ -1,0 +1,6 @@
+__pycache__/
+.env
+.streamlit/secrets.toml
+*.xlsx
+*.csv
+recipe.json
